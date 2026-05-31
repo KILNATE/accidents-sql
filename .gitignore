@@ -1,0 +1,4 @@
+accidents.db
+__pycache__/
+venv/
+data/*.csv
